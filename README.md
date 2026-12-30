@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:0891b2,100:059669&height=175&section=header&text=Khushboo%20Kewat&fontSize=44&fontColor=f8fafc&fontAlignY=38&desc=Backend%20%26%20Data%20Engineer%20%7C%20AWS%20Serverless%20%E2%80%A2%20PySpark%20%E2%80%A2%20Airflow%20%E2%80%A2%20REST%20APIs&descSize=16&descAlignY=63&descColor=cbd5e1" alt="Khushboo Kewat Banner" width="100%" />
+  <img src="./banner.svg" alt="Khushboo Kewat — Backend and Data Engineer Banner" width="100%" />
 
   <p>
     <a href="https://khushboo1234-kewat.github.io/">
